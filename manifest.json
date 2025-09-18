@@ -1,0 +1,13 @@
+{
+  "manifest_version": 2,
+  "name": "AutoLogin Extension",
+  "version": "1.0",
+  "description": "Automatically logs in to the kiosk website.",
+  "content_scripts": [
+    {
+      "matches": ["http://190.5.101.250/cydproject/public*"],
+      "js": ["autologin.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
